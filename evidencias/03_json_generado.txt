@@ -1,0 +1,11 @@
+{
+  "id": "62ed257a",
+  "situacion": "Una tormenta eléctrica amenaza la ciudad flotante",
+  "mundo": "Aerópolis, un archipiélago de islas que flotan sobre las nubes",
+  "sentimientos": [
+    "nostalgia",
+    "miedo",
+    "esperanza"
+  ],
+  "creadoEn": "2026-11-30T21:47:09.743Z"
+}
