@@ -1,29 +1,41 @@
 # Evidencias
 
-En esta carpeta se guardan los registros de las pruebas del taller.
+Capturas y archivos de las pruebas del taller **versos-ia**.
 
-## Registros incluidos
+## Capturas de pantalla
 
 | Archivo | Qué muestra |
 | --- | --- |
-| `02_ejecuciones_y_reutilizacion.txt` | Validaciones de argumentos, ejecución del Paso 1 y segunda ejecución que reutiliza los archivos sin llamar a las APIs. |
-| `03_json_generado.txt` | Contenido del objeto JSON generado en `data/mundo_62ed257a.json`. |
-| `04_errores_api.txt` | Tres errores provocados con su mensaje en español: 401 (clave inválida), 404 (URL inexistente) y error de conexión (URL mal escrita). |
-| `05_npm_publish_dry_run_con_gitignore.txt` | `npm publish --dry-run` con `.gitignore`: no aparecen `.env`, `data/`, `versos/` ni `audios/`. |
-| `06_npm_publish_dry_run_sin_gitignore.txt` | El mismo comando con `.gitignore` renombrado: **sí aparecen** `.env`, `data/`, `versos/` y `audios/`. |
+| `01_mundo1_ejecucion.png` | Comando y salida completa del Mundo 1 (Aerópolis). |
+| `02_mundo1_archivos.png` | Archivos generados del Mundo 1: JSON, verso `.txt` y audio `.wav`. |
+| `03_mundo1_audio.png` | Propiedades/detalles del audio del Mundo 1 (tamaño y duración). |
+| `04_mundo2_ejecucion.png` | Comando y salida completa del Mundo 2 (Lumeria). |
+| `05_mundo2_archivos.png` | Archivos generados del Mundo 2: JSON, verso `.txt` y audio `.wav`. |
+| `06_mundo2_audio.png` | Propiedades/detalles del audio del Mundo 2 (tamaño y duración). |
+| `07_reutilizacion.png` | Segunda ejecución del mismo comando: reutiliza `.txt` y `.wav` sin llamar a las APIs. |
+| `08_error_401.png` | Error 401: API key inválida. |
+| `09_error_404.png` | Error 404: URL inexistente. |
+| `10_error_conexion.png` | Error de conexión: URL mal escrita. |
+| `11_dryrun_con_gitignore.png` | `npm publish --dry-run` con `.gitignore`: no aparece `.env` ni las carpetas generadas. |
+| `12_dryrun_sin_gitignore.png` | `npm publish --dry-run` sin `.gitignore`: **sí aparece** `.env` (experimento). |
 
-## Capturas que debes agregar con tus claves reales
+## Audios de los dos mundos
 
-Estas capturas necesitan ejecutar el programa con claves válidas de Groq y Cloudflare:
+| Archivo | Mundo |
+| --- | --- |
+| `mundo_62ed257a.wav` | Mundo 1 · Aerópolis (nostalgia, miedo, esperanza). |
+| `mundo_4c696ffc.wav` | Mundo 2 · Lumeria (soledad, asombro, ternura). |
 
-1. Ejecución completa del **mundo 1** (comando y salida en consola).
-2. Ejecución completa del **mundo 2** (comando y salida en consola).
-3. Archivos generados de cada mundo: JSON, verso `.txt` y audio `.wav` (con tamaño y duración del audio).
-4. Segunda ejecución del mismo comando mostrando la reutilización de archivos.
-5. Tres errores provocados con su mensaje explicativo (puedes reutilizar `04_errores_api.txt` y agregar capturas).
-6. `npm publish --dry-run` con y sin `.gitignore`.
-7. `git ls-files` donde se vea que `.env` **no** está en el repositorio.
-8. Copia de los audios de los dos mundos en esta carpeta.
+## Seguridad
 
-> Recuerda: nunca dejes tus claves visibles en las capturas. Si vas a mostrar el `.env`,
+El archivo `.env` **no** está versionado. Se comprueba con:
+
+```bat
+git ls-files
+git check-ignore -v .env
+```
+
+La salida de estos comandos está en `13_git_ls_files.txt`.
+
+> Nunca dejes tus claves visibles en las capturas. Si vas a mostrar el `.env`,
 > tapa las claves.

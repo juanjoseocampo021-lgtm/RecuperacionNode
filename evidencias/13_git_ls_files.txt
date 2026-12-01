@@ -1,0 +1,30 @@
+$ git ls-files
+.env.example
+.gitignore
+PROMPT.md
+README.md
+evidencias/01_mundo1_ejecucion.png
+evidencias/02_mundo1_archivos.png
+evidencias/03_mundo1_audio.png
+evidencias/04_mundo2_ejecucion.png
+evidencias/05_mundo2_archivos.png
+evidencias/06_mundo2_audio.png
+evidencias/07_reutilizacion.png
+evidencias/08_error_401.png
+evidencias/09_error_404.png
+evidencias/10_error_conexion.png
+evidencias/11_dryrun_con_gitignore.png
+evidencias/12_dryrun_sin_gitignore.png
+evidencias/README.md
+evidencias/mundo_4c696ffc.wav
+evidencias/mundo_62ed257a.wav
+package-lock.json
+package.json
+src/index.js
+src/mundo.js
+src/verso.js
+src/voz.js
+
+# Comprobacion: el archivo .env NO aparece en la lista anterior.
+$ git check-ignore -v .env
+.gitignore:2:.env	.env
